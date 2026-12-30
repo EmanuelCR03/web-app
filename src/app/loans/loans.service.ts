@@ -1229,7 +1229,7 @@ export class LoansService {
             chargeId,
             amount: charge.amount
           };
-          if (charge.id && charge.id !== chargeId) {
+          if (charge.id) {
             mappedCharge.id = charge.id;
           }
           if (charge.dueDate) {
@@ -1245,6 +1245,8 @@ export class LoansService {
         })
         .filter(Boolean),
       disbursementData: loansAccount.disbursementData.map((item: any) => ({
+        id: item.id,
+        loanChargeId: item.loanChargeId,
         expectedDisbursementDate: this.dateUtils.formatDate(item.expectedDisbursementDate, dateFormat),
         principal: item.principal
       })),
@@ -1313,7 +1315,17 @@ export class LoansService {
   }
 
   getLoanDisbursementDetailsData(): DisbursementData[] {
-    return JSON.parse(localStorage.getItem('disbursementData'));
+    try {
+      const data = JSON.parse(localStorage.getItem('disbursementData') ?? '[]');
+      return Array.isArray(data)
+        ? data.filter(
+            (item): item is DisbursementData =>
+              item !== null && typeof item === 'object' && !Array.isArray(item) && Object.keys(item).length > 0
+          )
+        : [];
+    } catch {
+      return [];
+    }
   }
 
   /**

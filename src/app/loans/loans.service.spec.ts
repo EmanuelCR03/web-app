@@ -276,6 +276,56 @@ describe('LoansService - loan request payload', () => {
     expect(payload.principal).toBe(1500.75);
     expect(payload.principalAmount).toBeUndefined();
   });
+
+  it('sends every charge and the loan charge id of the saved ones', () => {
+    const payload = service.buildLoanRequestPayload(
+      {
+        principalAmount: 10000,
+        disbursementData: [],
+        charges: [
+          { id: 4, chargeId: 4, amount: 50 },
+          { id: 22, chargeId: 4, amount: 50 },
+          { chargeId: 4, amount: 60 }
+        ]
+      },
+      { clientId: 1 },
+      [],
+      'en',
+      'dd MMMM yyyy'
+    );
+
+    expect(payload.charges).toEqual([
+      { id: 4, chargeId: 4, amount: 50 },
+      { id: 22, chargeId: 4, amount: 50 },
+      { chargeId: 4, amount: 60 }
+    ]);
+  });
+
+  it('sends the id and the loan charge of a saved tranche', () => {
+    const payload = service.buildLoanRequestPayload(
+      {
+        principalAmount: 10000,
+        multiDisburseLoan: true,
+        disbursementData: [
+          { id: 1, loanChargeId: '21', expectedDisbursementDate: [
+              2026,
+              2,
+              1
+            ], principal: 6000 },
+          { expectedDisbursementDate: new Date(), principal: 4000 }
+        ]
+      },
+      { clientId: 1 },
+      [],
+      'en',
+      'dd MMMM yyyy'
+    );
+
+    expect(payload.disbursementData).toEqual([
+      { id: 1, loanChargeId: '21', expectedDisbursementDate: '06 October 2026', principal: 6000 },
+      { expectedDisbursementDate: '06 October 2026', principal: 4000 }
+    ]);
+  });
 });
 
 describe('LoansService - buildLoanRequestPayload with the semi-monthly frequency', () => {
@@ -671,5 +721,49 @@ describe('LoansService - loan at a date', () => {
     expect(req.request.context.get(HANDLE_SESSION_EXPIRY)).toBe(true);
     expect(req.request.context.get(BYPASS_HTTP_CACHE)).toBe(true);
     req.flush({});
+  });
+
+  describe('getLoanDisbursementDetailsData', () => {
+    afterEach(() => jest.restoreAllMocks());
+
+    it('returns parsed array when localStorage contains valid disbursement data', () => {
+      const items = [{ id: 1, principal: 500 }];
+      jest.spyOn(localStorage, 'getItem').mockReturnValue(JSON.stringify(items));
+
+      expect(service.getLoanDisbursementDetailsData()).toEqual(items);
+    });
+
+    it('returns an empty array when disbursementData is missing', () => {
+      jest.spyOn(localStorage, 'getItem').mockReturnValue(null);
+
+      expect(service.getLoanDisbursementDetailsData()).toEqual([]);
+    });
+
+    it('returns an empty array when disbursementData contains invalid JSON', () => {
+      jest.spyOn(localStorage, 'getItem').mockReturnValue('{not-valid-json');
+
+      expect(service.getLoanDisbursementDetailsData()).toEqual([]);
+    });
+
+    it('returns an empty array when disbursementData is not an array', () => {
+      jest.spyOn(localStorage, 'getItem').mockReturnValue(JSON.stringify({ id: 1 }));
+
+      expect(service.getLoanDisbursementDetailsData()).toEqual([]);
+    });
+
+    it('filters out malformed entries such as null, primitives, arrays, and empty objects', () => {
+      const validItem = { id: 1, principal: 500 };
+      const rawData = [
+        null,
+        {},
+        'invalid',
+        123,
+        [],
+        validItem
+      ];
+      jest.spyOn(localStorage, 'getItem').mockReturnValue(JSON.stringify(rawData));
+
+      expect(service.getLoanDisbursementDetailsData()).toEqual([validItem]);
+    });
   });
 });

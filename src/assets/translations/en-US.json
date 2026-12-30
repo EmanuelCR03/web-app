@@ -2303,6 +2303,9 @@
       "Download PDF": "Download PDF",
       "Download CSV": "Download CSV",
       "Draw": "Draw",
+      "Duplicate": "Duplicate",
+      "Move Down": "Move Down",
+      "Move Up": "Move Up",
       "Edit": "Edit",
       "Edit Code": "Edit Code",
       "Edit Criteria Definition": "Edit Criteria Definition",
@@ -2447,6 +2450,7 @@
       "Undo Rejection": "Undo Rejection",
       "Undo Reset": "Undo Reset",
       "Undo Transfer": "Undo Transfer",
+      "Undo Withdrawal": "Undo Withdrawal",
       "Undo from Client Charge": "Undo from Client Charge",
       "Unpin": "Unpin",
       "Update Default Savings": "Update Default Savings",
@@ -2615,6 +2619,7 @@
       "Fees": "Fees",
       "Fixed Amount": "Fixed Amount",
       "Flat": "Flat",
+      "FLAT": "Flat",
       "Friday": "Friday",
       "Full Leap Year": "Full Leap Year",
       "Full loan term": "Full loan term",
@@ -2623,6 +2628,7 @@
       "Goodwill credit": "Goodwill credit",
       "Group": "Group",
       "HeavensFamily Unique": "HeavensFamily Unique",
+      "Hold": "Hold",
       "Horizontal": "Horizontal",
       "Id": "Id",
       "In Arrears": "In Arrears",
@@ -2689,6 +2695,7 @@
       "Per month": "Per month",
       "Per year": "Per year",
       "Percentage": "Percentage",
+      "PERCENTAGE": "Percentage",
       "Portfolio": "Portfolio",
       "Principal": "Principal",
       "Principal only": "Principal only",
@@ -2920,6 +2927,7 @@
       "Cash Payment": "Cash Payment",
       "Charge Amortization": "Charge Amortization",
       "Confirmation": "Confirmation",
+      "Guarantees": "Guarantees",
       "Pricing": "Pricing",
       "Receipt": "Receipt",
       "Unable to Load Receipt": "Unable to Load Receipt",
@@ -3602,7 +3610,11 @@
       "Amortization Income Type": "Amortization Income Type",
       "Amortization Period Type": "Amortization Period Type",
       "Enable charge amortization": "Enable charge amortization",
+      "Guaranteed Amount": "Guaranteed Amount",
+      "Loan Amount": "Loan Amount",
+      "Released Amount": "Released Amount",
       "Search by name or GL code": "Search by name or GL code",
+      "Transferred Amount": "Transferred Amount",
       "Usage": "Usage",
       "Header": "Header",
       "Detail": "Detail",
@@ -3959,6 +3971,7 @@
       "Content Type": "Content Type",
       "Core Report": "Core Report",
       "Count": "Count",
+      "Count starts again every": "Count starts again every",
       "Country": "Country",
       "Country Code": "Country Code",
       "Country District": "Country District",
@@ -5467,6 +5480,7 @@
       "Monthly Expenditure Amount": "Monthly Expenditure Amount",
       "Where do the funds to open the account come from?": "Where do the funds to open the account come from?",
       "Allocation of resources for operations": "Allocation of resources for operations",
+      "Allow free withdrawals": "Allow free withdrawals",
       "Number of Shares": "Number of Shares",
       "% of Shares": "% of Shares",
       "Use: Single family residential building": "Use: Single family residential building",
@@ -5614,6 +5628,7 @@
       "Company Where You Work": "Company where you work",
       "Company Address": "Company address",
       "Number Of Economic Dependents": "Number of economic dependents",
+      "Number of free withdrawals": "Number of free withdrawals",
       "Business Name": "Business Name",
       "Is Pep": "Is PEP",
       "Pep Details": "PEP Details",
@@ -5708,6 +5723,7 @@
       "Annual Fee": "Annual Fee",
       "Annual Fees": "Annual Fees",
       "Charge Date": "Charge Date",
+      "Charge only for one payment type": "Charge only for one payment type",
       "Confirm Reject": "Confirm Reject",
       "Deposit": "Deposit",
       "Deposit Term In multiple of": "Deposit Term In multiple of",
@@ -6033,7 +6049,12 @@
     },
     "text": {
       "Charge amortization is not supported with cash based accounting": "Charge amortization is not supported with cash based accounting",
+      "Guarantees could not be loaded": "The guarantees could not be loaded.",
+      "Loans this client guarantees with savings": "Loans that this client guarantees with savings.",
       "Manage offices description": "Offices and branches of your organization, and how they report to each other.",
+      "No savings were put on hold for a loan": "No savings of this account were put on hold for a loan.",
+      "On hold funds could not be loaded": "The funds on hold could not be loaded.",
+      "Savings on hold as a guarantee for loans": "Savings put on hold and released as a guarantee for loans.",
       "Showing offices of total": "Showing {{shown}} of {{total}} offices",
       "No offices match the search": "No offices match the search.",
       "Manage employees description": "Employees of your organization, grouped by the office they work in.",
@@ -6104,6 +6125,7 @@
       "Credit extended against shares, mutual funds, or fixed deposits without liquidating the underlying investment": "Credit extended against shares, mutual funds, or fixed deposits without liquidating the underlying investment.",
       "Long-tenure financing to purchase, construct, or renovate a residential property": "Long-tenure financing to purchase, construct, or renovate a residential property.",
       "Merchant Cash Advance": "Merchant Cash Advance",
+      "This client does not guarantee any loan": "This client does not guarantee any loan with savings.",
       "Working capital advanced against future card or digital sales, repaid as a percentage of daily transactions": "Working capital advanced against future card or digital sales, repaid as a percentage of daily transactions.",
       "Mortgage Loan (LAP)": "Mortgage Loan (LAP)",
       "No resets have been recorded for this loan": "No resets have been recorded for this loan.",
@@ -6555,6 +6577,7 @@
       "GLIM members have different statuses": "The member loans have different statuses, so some group actions are not available.",
       "GSIM account not fully loaded": "The member savings accounts could not all be loaded. Refresh before you continue.",
       "GSIM account not reloaded": "The action was done, but the updated savings accounts could not be loaded. Refresh before you continue.",
+      "Surveys not reloaded": "The survey was changed, but the updated surveys could not be loaded. Retry before you change another survey.",
       "GSIM action may have been applied": "The action may have been done, but Fineract did not confirm it. Refresh to check the savings accounts before trying again.",
       "GSIM members have different statuses": "The member savings accounts have different statuses, so some group actions are not available.",
       "GSIM members not changed": "The action did not change the savings account of:",
@@ -8731,6 +8754,9 @@
       "undoRejection": {
         "success": "Client rejection undone successfully.",
         "failure": "Failed to undo client rejection."
+      },
+      "undoWithdrawal": {
+        "success": "Client withdrawal undone successfully."
       },
       "transfer": {
         "success": "Client transfer proposed successfully.",
@@ -14658,6 +14684,452 @@
       "save": "The service could not be saved.",
       "partlySaved": "Only some of the changes were saved. Save again to finish.",
       "outcomeUnknown": "The server did not confirm the last change, so it may or may not have been saved. Go back to the list and open the service again before making more changes."
+    }
+  },
+  "treasury": {
+    "title": "Treasury Operations",
+    "description": "Follow the treasury batches of the day and review the ones that need your authorization.",
+    "nav": {
+      "dashboard": "Dashboard",
+      "inbox": "Authorization Inbox"
+    },
+    "filters": {
+      "all": "All",
+      "clear": "Clear filters",
+      "dateInvalid": "Enter a valid date."
+    },
+    "fields": {
+      "request": "Request",
+      "requestNumber": "Request no. {{id}}",
+      "batch": "Batch",
+      "reference": "Reference",
+      "businessDate": "Business date",
+      "office": "Branch",
+      "service": "Service",
+      "channel": "Channel",
+      "classification": "Classification",
+      "transactionType": "Transaction type",
+      "currency": "Currency",
+      "amount": "Amount",
+      "transactions": "Transactions",
+      "transactionCount": "Transactions: {{count}}",
+      "submitted": "Submitted",
+      "risk": "Risk",
+      "requirement": "Required authorization",
+      "authorizationStatus": "Authorization status",
+      "processingStatus": "Processing status",
+      "permittedActions": "Your actions",
+      "account": "Account",
+      "policy": "Policy reference",
+      "configurationVersion": "Configuration version",
+      "contentHash": "Content fingerprint (SHA-256)",
+      "authorizedAmount": "Authorized amount",
+      "limit": "Limit",
+      "evaluated": "Evaluated",
+      "warning": "Warning from",
+      "maximum": "Maximum",
+      "ceiling": "Absolute maximum",
+      "outcome": "Result",
+      "customer": "Customer",
+      "clientNumber": "Client no. {{id}}",
+      "loanNumber": "Loan no. {{id}}",
+      "destination": "Destination account"
+    },
+    "errors": {
+      "load": "The information could not be loaded.",
+      "showingEarlier": "The last information received is still shown.",
+      "filters": "The server did not accept these filters. Clear them and try again.",
+      "forbidden": "You do not have permission to see this information.",
+      "headOffice": "Only head office users can see this information.",
+      "notFound": "This record does not exist or belongs to a branch you cannot see.",
+      "notInstalled": "Treasury operations are not available on this server."
+    },
+    "dashboard": {
+      "loading": "Loading the dashboard…",
+      "updatedAt": "Updated {{time}}",
+      "branchOnly": "Processing figures, integrations and daily batches are for head office users only. You can review the requests of your branch in the inbox.",
+      "openInbox": "Open inbox",
+      "figures": "Treasury figures",
+      "unavailable": "Not available",
+      "integrations": "Integration status",
+      "hostToHost": "Banorte Host-to-Host",
+      "stp": "STP (SPEI)",
+      "agent": "Treasury agent",
+      "daily": "Daily processing",
+      "environment": "Environment",
+      "ordersAwaitingAnswer": "Orders awaiting an answer",
+      "unknownOrders": "Orders with an unknown outcome",
+      "agentInterval": "Configured to run every {{minutes}} minutes",
+      "lastAttempt": "Last execution",
+      "lastSuccess": "Last successful execution",
+      "nextRun": "Next execution",
+      "never": "None yet",
+      "dailyEnabled": "Daily batches are switched on.",
+      "dailyDisabled": "Daily batches are switched off.",
+      "cutoff": "Cutoff time",
+      "deadline": "Authorization deadline",
+      "transmission": "Transmission time",
+      "timezone": "Time zone",
+      "lastEndOfDay": "Last end of day",
+      "runs": "Recent executions",
+      "noRuns": "No executions yet",
+      "batchesProcessed": "Batches processed: {{count}}",
+      "separation": "Separation of funds",
+      "separationDay": "Business date {{date}}, closed on {{time}}",
+      "external": "Recorded outside a batch",
+      "noMovements": "No transactions",
+      "noDay": "No business date has been closed yet. These totals appear after the end of day.",
+      "batches": "Daily batches",
+      "batchesHelp": "Open a batch to see its branch, its progress and its authorization request.",
+      "loadingBatches": "Loading batches…",
+      "scope": "Batches shown",
+      "scopeDaily": "Daily batches",
+      "scopeAll": "All batches",
+      "noBatches": "There are no daily batches yet.",
+      "noMatches": "No batches match the filters.",
+      "branchCards": {
+        "checker": "Pending authorization",
+        "exception": "Pending executive approval",
+        "scope": "Requests of the branches you can see"
+      },
+      "cards": {
+        "pendingAuthorization": {
+          "title": "Pending authorization",
+          "scope": "Batches of today, including those not submitted yet"
+        },
+        "awaitingTransmission": {
+          "title": "Authorized, awaiting transmission",
+          "scope": "Batches of today that have not been sent to a bank"
+        },
+        "pendingResponses": {
+          "title": "Pending bank responses",
+          "scope": "Sent batches of any date without a final answer"
+        },
+        "rejectedOrFailed": {
+          "title": "Rejected or failed batches",
+          "scope": "Batches of today"
+        },
+        "reconciliation": {
+          "title": "Requiring reconciliation",
+          "scope": "Transactions of any date"
+        },
+        "issues": {
+          "title": "Open processing issues",
+          "scope": "Issues of any date that somebody has to solve"
+        }
+      },
+      "figure": {
+        "expiredBatches": "Not sent on earlier dates",
+        "unknownOutcomes": "Unknown outcome",
+        "rejectedBatches": "Rejected",
+        "failedBatches": "Failed",
+        "rejectedMovements": "Rejected transactions",
+        "waitingRetries": "Waiting for a retry"
+      },
+      "integrationHelp": {
+        "NOT_CONFIGURED": "No configuration is in force.",
+        "DISABLED": "Switched off in the current configuration.",
+        "UNAVAILABLE": "Nothing can be exchanged until the problems below are solved.",
+        "TEST": "Set up for a test environment, not for real payments.",
+        "PRODUCTION": "Set up for production. This does not confirm that the bank is answering."
+      }
+    },
+    "inbox": {
+      "view": "Requests shown",
+      "checker": "Checker inbox",
+      "mine": "My requests",
+      "search": "Search by reference",
+      "referenceInvalid": "Use only letters, digits and . _ : -",
+      "loading": "Loading requests…",
+      "review": "Review",
+      "own": "Your request",
+      "viewOnly": "View only",
+      "emptyChecker": "Nothing is waiting for a checker.",
+      "emptyMine": "You have not submitted any requests.",
+      "noMatches": "No requests match the filters."
+    },
+    "detail": {
+      "title": "Authorization request",
+      "back": "Back to the inbox",
+      "loading": "Loading the request…",
+      "batch": "Batch details",
+      "totals": "Totals by transaction type",
+      "signatures": "Signatures",
+      "maker": "Maker",
+      "checker": "Checker",
+      "executive": "Executive",
+      "notSigned": "Not signed yet",
+      "limits": "Risk and limits",
+      "noLimits": "The limits could not be evaluated.",
+      "transactions": "Transactions",
+      "loadingTransactions": "Loading transactions…",
+      "masked": "Customer, loan and destination details are hidden because you do not have permission to see clients.",
+      "withheld": "Hidden",
+      "history": "History",
+      "moreHistory": "Show more",
+      "changedTo": "changed to",
+      "system": "System",
+      "notPaid": "Authorized does not mean paid: this batch has not been sent to the bank.",
+      "own": "You submitted this request, so another user has to review it.",
+      "noPermission": "You can see this request, but you do not have permission to authorize it.",
+      "notPermitted": "You cannot decide on this request in its current state.",
+      "waitingForExecutive": "The checker has approved. An executive now has to decide on the exception."
+    },
+    "decision": {
+      "reason": "Reason",
+      "reasonOptional": "Comment (optional)",
+      "reasonRequired": "Enter a reason.",
+      "reasonTooLong": "Use at most {{max}} characters.",
+      "sendsNothing": "Your decision sends nothing to the bank.",
+      "sending": "Sending your decision…",
+      "unknown": "The server did not confirm your decision, so it may or may not have been recorded. Check the request, or send the same decision again: it counts only once.",
+      "check": "Check the request",
+      "sendAgain": "Send again",
+      "stillPending": "The request is still pending.",
+      "noLongerPending": "The request is no longer pending. Its current status is shown below.",
+      "signInChanged": "Your sign-in changed. Reopen this request to review it again.",
+      "reviewAgain": "The request was loaded again. Review it before you decide.",
+      "reviewed": "I have reviewed it",
+      "title": {
+        "APPROVE": "Approve batch",
+        "REFER": "Refer batch to an executive",
+        "REJECT": "Reject batch"
+      },
+      "explanation": {
+        "APPROVE": "You authorize this batch as checker. Nothing is sent to the bank now and no funds move.",
+        "REFER": "This batch is over its limits. Your approval refers it to an executive, who takes the final decision. Nothing is sent to the bank now.",
+        "REJECT": "The batch is cancelled and its transactions are released, so that the maker can correct them and submit a new batch."
+      },
+      "confirm": {
+        "APPROVE": "Approve",
+        "REFER": "Approve and refer",
+        "REJECT": "Reject"
+      },
+      "done": {
+        "AUTHORIZED": "The batch is authorized. Nothing has been sent to the bank.",
+        "PENDING_EXCEPTION": "Your approval was recorded. The batch now waits for an executive.",
+        "REJECTED": "The batch was rejected. Its transactions can be corrected and submitted in a new batch.",
+        "VOIDED": "The request was withdrawn."
+      },
+      "refused": {
+        "conflict": "The request changed or somebody else decided first. Your decision was not recorded.",
+        "configuration_changed": "The treasury configuration changed after this request was submitted. Your decision was not recorded.",
+        "content_changed": "The content of the batch changed after it was submitted. Your decision was not recorded.",
+        "authorization_expired": "The time to authorize this batch is over. Your decision was not recorded.",
+        "limits_not_evaluated": "The limits of this batch could not be evaluated. Your decision was not recorded.",
+        "authorization_not_found": "This request no longer exists or belongs to a branch you cannot see.",
+        "self_approval": "You cannot decide on a request you submitted yourself.",
+        "limit_exceeded": "The batch is over a limit that nobody can exceed. Your decision was not recorded.",
+        "limit_not_configured": "A limit that applies to this batch is not configured. Your decision was not recorded.",
+        "other": "Your decision was not recorded."
+      }
+    },
+    "batch": {
+      "title": "Treasury batch",
+      "back": "Back to the dashboard",
+      "loading": "Loading the batch…",
+      "daily": "Formed by the daily process",
+      "manual": "Not part of the daily process",
+      "officeUnknown": "Shown after the batch is submitted",
+      "file": "Bank file",
+      "noFile": "Not generated",
+      "issue": "Processing issue",
+      "openRequest": "Open authorization request",
+      "noRequest": "This batch has not been submitted for authorization.",
+      "results": "Transactions by status",
+      "outcomes": "Processing steps",
+      "noOutcomes": "No steps recorded yet"
+    },
+    "codes": {
+      "authorization": {
+        "NOT_REQUIRED": "Not required",
+        "UNSUBMITTED": "Not submitted",
+        "PENDING_CHECKER": "Pending checker",
+        "PENDING_EXCEPTION": "Pending executive",
+        "AUTHORIZED": "Authorized",
+        "REJECTED": "Rejected",
+        "VOIDED": "Withdrawn"
+      },
+      "processing": {
+        "DRAFT": "Draft",
+        "READY_FOR_TRANSMISSION": "Ready to send",
+        "TRANSMITTING": "Sending",
+        "TRANSMITTED": "Sent",
+        "ACKNOWLEDGED": "Received by the bank",
+        "UNCERTAIN": "Unknown outcome",
+        "ACCEPTED": "Accepted by the bank",
+        "SETTLED": "Settled",
+        "REJECTED": "Rejected",
+        "FAILED": "Failed",
+        "CANCELLED": "Cancelled"
+      },
+      "risk": {
+        "GREEN": "Low (green)",
+        "AMBER": "Medium (amber)",
+        "RED": "High (red)",
+        "UNAVAILABLE": "Not available"
+      },
+      "requirement": {
+        "STANDARD": "Approval by one checker",
+        "REINFORCED": "Approval by one checker, with a reason",
+        "EXCEPTION": "Approval by a checker and an executive, with reasons"
+      },
+      "reason": {
+        "SERVICE_NOT_CONFIGURED": "The service has no limits configured"
+      },
+      "problem": {
+        "CONFIGURATION_CHANGED": "Configuration changed",
+        "AUTHORIZATION_EXPIRED": "Expired",
+        "CONTENT_CHANGED": "Content changed",
+        "LIMITS_NOT_EVALUATED": "Limits not evaluated"
+      },
+      "problemDetail": {
+        "CONFIGURATION_CHANGED": "The treasury configuration changed after this request was submitted, so it can no longer be approved. The maker has to submit a new batch.",
+        "AUTHORIZATION_EXPIRED": "The time to authorize this batch is over, so it can no longer be approved. The maker has to submit a new batch.",
+        "CONTENT_CHANGED": "The content of the batch is no longer what was submitted, so it cannot be approved.",
+        "LIMITS_NOT_EVALUATED": "The limits of this batch could not be evaluated, so it cannot be approved."
+      },
+      "integrationProblem": {
+        "NOT_CONFIGURED": "There is no approved configuration.",
+        "TRANSMISSION_DISABLED": "Transmission is switched off.",
+        "EXCHANGE_NOT_INSTALLED": "The file exchange is not installed on the server.",
+        "TRANSPORT_PROFILE_NOT_AVAILABLE": "The server has no connection settings for the bank.",
+        "TRANSPORT_ENVIRONMENT_MISMATCH": "The connection settings belong to another environment.",
+        "STP_DISABLED": "STP is switched off.",
+        "STP_NOT_INSTALLED": "The STP connection is not installed on the server.",
+        "STP_PROFILE_NOT_AVAILABLE": "The server has no connection settings for STP.",
+        "STP_ENVIRONMENT_MISMATCH": "The STP settings belong to another environment.",
+        "STP_CONTRACT_NOT_AVAILABLE": "The configured STP interface version is not available.",
+        "STP_CONTRACT_NOT_CERTIFIED": "The STP interface version is not certified for this environment.",
+        "STP_SECRET_NOT_AVAILABLE": "The server has no STP signing key."
+      },
+      "limit": {
+        "TRANSACTION": "Largest transaction",
+        "BATCH": "Batch amount",
+        "ITEM": "Transactions in the batch",
+        "DAILY": "Amount of the day",
+        "DAILY_OPERATION": "Transactions of the day"
+      },
+      "outcome": {
+        "WITHIN": "Within the limit",
+        "WARNING": "Warning level reached",
+        "EXCEEDED": "Over the limit",
+        "PROHIBITED": "Over the absolute maximum",
+        "NOT_CONFIGURED": "Not configured"
+      },
+      "classification": {
+        "CUSTOMER": "Customer funds",
+        "ENTITY": "Entity funds",
+        "CREDIT_ACCESSORY": "Credit accessories",
+        "ADMINISTRATIVE": "Administrative",
+        "UNCLASSIFIED": "Not classified"
+      },
+      "channel": {
+        "BANORTE": "Banorte",
+        "STP": "STP",
+        "INTERNAL": "Internal"
+      },
+      "transactionType": {
+        "REFERENCED_DEPOSIT": "Referenced deposit",
+        "CUSTOMER_WITHDRAWAL": "Customer withdrawal",
+        "CREDIT_DISBURSEMENT": "Credit disbursement",
+        "STP_INCOMING": "STP incoming",
+        "STP_OUTGOING": "STP outgoing",
+        "CREDIT_ACCESSORY": "Credit accessory",
+        "OPERATIONAL_INCOME": "Operating income",
+        "OPERATIONAL_EXPENSE": "Operating expense",
+        "SUPPLIER_PAYMENT": "Supplier payment",
+        "SERVICE_PAYMENT": "Service payment",
+        "INTERNAL_TREASURY_MOVEMENT": "Internal treasury transfer",
+        "PAYROLL": "Payroll",
+        "OTHER_ADMINISTRATIVE": "Other administrative",
+        "UNCLASSIFIED": "Not classified"
+      },
+      "action": {
+        "APPROVE": "Approve",
+        "REFER": "Refer",
+        "REJECT": "Reject"
+      },
+      "decision": {
+        "APPROVED": "Approved",
+        "REJECTED": "Rejected"
+      },
+      "event": {
+        "BATCH_CREATED": "Batch created",
+        "STATUS_CHANGED": "Status changed",
+        "FILE_REGISTERED": "Bank file registered",
+        "ITEM_RESULT_RECORDED": "Transaction result recorded",
+        "ATTEMPT_BLOCKED": "Attempt blocked",
+        "FUNDS_HELD": "Funds held",
+        "FUNDS_RELEASED": "Funds released",
+        "RETRY_REQUESTED": "Retry requested",
+        "ISSUE_CLOSED": "Issue closed",
+        "STATEMENT_DECIDED": "Bank statement matched",
+        "SETTLEMENT_BOOKED": "Settlement booked"
+      },
+      "integration": {
+        "NOT_CONFIGURED": "Not configured",
+        "DISABLED": "Switched off",
+        "UNAVAILABLE": "Unavailable",
+        "TEST": "Test environment",
+        "PRODUCTION": "Set up for production",
+        "STOPPED": "Not scheduled",
+        "NOT_RUN": "No executions yet"
+      },
+      "job": {
+        "DAILY_BATCH": "Daily batches",
+        "AGENT_CYCLE": "Agent cycle",
+        "END_OF_DAY": "End of day"
+      },
+      "run": {
+        "RUNNING": "Running",
+        "COMPLETED": "Completed",
+        "COMPLETED_WITH_EXCEPTIONS": "Completed with exceptions",
+        "FAILED": "Failed",
+        "INTERRUPTED": "Interrupted"
+      },
+      "day": {
+        "FAILED_PROCESSING": "Processing failed",
+        "PENDING_AUTHORIZATION": "Pending authorization",
+        "PENDING_BANK_RESPONSE": "Pending bank response",
+        "COMPLETED_WITH_EXCEPTIONS": "Completed with exceptions",
+        "RECONCILIATION_REQUIRED": "Reconciliation required",
+        "COMPLETED": "Completed"
+      },
+      "environment": {
+        "DISABLED": "None",
+        "TEST": "Test",
+        "PRODUCTION": "Production"
+      },
+      "file": {
+        "GENERATED": "Generated",
+        "ENCRYPTED": "Encrypted",
+        "PUBLISHING": "Being delivered",
+        "PUBLISHED": "Delivered to the bank",
+        "OUTCOME_UNKNOWN": "Delivery not confirmed",
+        "FAILED": "Failed",
+        "ARCHIVED": "Archived"
+      },
+      "issue": {
+        "WAITING": "Waiting for a retry",
+        "OPEN": "Open",
+        "CLOSED": "Closed"
+      },
+      "stage": {
+        "PREPARATION": "Batch preparation",
+        "OUTBOUND": "Sending to the bank",
+        "INBOUND": "Receiving from the bank",
+        "RESPONSES": "Bank responses",
+        "RECONCILIATION": "Reconciliation",
+        "DAY_SUMMARY": "End-of-day summary"
+      },
+      "result": {
+        "SUCCEEDED": "Completed",
+        "RETRY_SCHEDULED": "Will be retried",
+        "REVIEW_REQUIRED": "Needs review",
+        "FAILED": "Failed",
+        "NOT_RUN": "Not executed"
+      }
     }
   }
 }
